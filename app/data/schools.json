@@ -5,7 +5,8 @@
     "type": "Primary",
     "curriculum": "UNEB",
     "boarding": false,
-    "fees_range": "500,000 - 1,200,000 UGX"
+    "fees_range": "500,000 - 1,200,000 UGX",
+    "description": "Metro Junior School is a private primary school located in Kampala, offering the UNEB curriculum with a strong focus on foundational education and holistic child development."
   },
   {
     "name": "St. Mary's College Kisubi",
@@ -13,6 +14,7 @@
     "type": "Secondary",
     "curriculum": "UNEB",
     "boarding": true,
-    "fees_range": "2,000,000 - 3,500,000 UGX"
+    "fees_range": "2,000,000 - 3,500,000 UGX",
+    "description": "St. Mary's College Kisubi is a well-known boarding secondary school in Wakiso District, following the UNEB curriculum and recognized for academic excellence and discipline."
   }
 ]
