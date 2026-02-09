@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Metro Junior School",
+    "location": "Kampala",
+    "type": "Primary",
+    "curriculum": "UNEB",
+    "boarding": false,
+    "fees_range": "500,000 - 1,200,000 UGX"
+  },
+  {
+    "name": "St. Mary's College Kisubi",
+    "location": "Wakiso",
+    "type": "Secondary",
+    "curriculum": "UNEB",
+    "boarding": true,
+    "fees_range": "2,000,000 - 3,500,000 UGX"
+  }
+]

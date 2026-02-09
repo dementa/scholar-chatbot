@@ -1,11 +1,11 @@
 from fastapi import APIRouter
 from app.schemas.chat import ChatRequest
+from app.services.chatbot import SchoolChatbot
 
 router = APIRouter()
+chatbot = SchoolChatbot()
 
 @router.post("/chat")
 def chat(request: ChatRequest):
-    return {
-        "question": request.question,
-        "answer": "This is a test response. AI coming soon."
-    }
+    answer = chatbot.ask(request.question)
+    return {"answer": answer}
